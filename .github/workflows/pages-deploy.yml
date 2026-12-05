@@ -3,7 +3,7 @@
 # Otherwise GitHub also runs pages-build-deployment with jekyll-build-pages
 # (Jekyll 3 / github-pages), which cannot load jekyll-theme-chirpy 7.x.
 
-name: Build and Deploy
+name: Chirpy site (Bundler / Jekyll 4)
 
 on:
   push:
